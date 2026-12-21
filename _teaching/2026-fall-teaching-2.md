@@ -11,9 +11,13 @@ location: "Baltimore, MD, United States"
 - Hosted weekly Discussion Session 
 - Held weekly office hours
 - Marked assignments and examinations
+- Proctored exams
 
 **Course Topics**
 - Probability and Statistics
 - Statistical Inference
 - Regression and modeling
 - Statistical Learning
+- Machine Learning
+
+Materials I made for this course could be found [Here](https://github.com/JustinTrenchcoat/ASDA_I_Materials)
