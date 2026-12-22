@@ -40,7 +40,9 @@ Research Experience
   * Shanghai Jiao Tong University, Shanghai, China
   * Project Title: A Study of the Sea Surface Temperature and Sea Surface Salinity Regimes in the Southern Atlantic Ocean
   * Supervisor: Dr. Anastasia Romanou
-  
+
+
+<!--
 Skills
 ======
 * Skill 1
@@ -61,7 +63,9 @@ Talks
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
-  
+
+-->
+
 Teaching Experience
 ======
   <ul>{% for post in site.teaching reversed %}
@@ -70,4 +74,6 @@ Teaching Experience
   
 Honors and Awards
 ======
-* 
+* Departmental Tuition Support Award (2025-2026; 3 semesters; $9906.5 USD total)
+* Dean's List (2021-2022; 2023-2024; 2024-2025)
+* Go Global International Self-Initiated Research Award (2025; $1000 CAD)
